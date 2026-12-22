@@ -29,7 +29,7 @@ A plain static site (HTML + CSS + a small amount of vanilla JavaScript). No buil
 
 ## Verification
 
-Every page was checked locally and on the live site on 20 December 2026: all internal links and assets resolve, every page returns HTTP 200, and the charts render without console errors at desktop and mobile widths. The HTML tables, the embedded chart data and the CSV files were also cross-checked against each other.
+Every page was checked locally and on the live site in 2026: all internal links and assets resolve, every page returns HTTP 200, and the charts render without console errors at desktop and mobile widths. The HTML tables, the embedded chart data and the CSV files were also cross-checked against each other.
 
 ## Editing
 
