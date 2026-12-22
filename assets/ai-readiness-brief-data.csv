@@ -1,0 +1,52 @@
+figure,dataset,group,value_pct,count,year,source,source_url,note
+Figure 1,AI use (view: use),Internal processes,86,31 of 36,2025,OECD Digital Government Outlook 2026,https://doi.org/10.1787/0496b2bc-en,"2023: 70% (23 of 33)"
+Figure 1,AI use (view: use),Public services,75,27 of 36,2025,OECD Digital Government Outlook 2026,https://doi.org/10.1787/0496b2bc-en,"2023: 67% (22 of 33)"
+Figure 1,AI use (view: use),Policymaking,36,13 of 36,2025,OECD Digital Government Outlook 2026,https://doi.org/10.1787/0496b2bc-en,"2023: 33% (11 of 33)"
+Figure 1,AI use (view: use),Oversight and accountability,33,12 of 36,2025,OECD Digital Government Outlook 2026,https://doi.org/10.1787/0496b2bc-en,"2023 not reported in source"
+Figure 1,Accountability controls (view: controls),Soft approaches (any),83,30 of 36,2025,OECD Digital Government Outlook 2026,https://doi.org/10.1787/0496b2bc-en,
+Figure 1,Accountability controls (view: controls),Oversight body exists (regulatory or ethical advisory),83,30 of 36,2025,OECD Digital Government Outlook 2026,https://doi.org/10.1787/0496b2bc-en,
+Figure 1,Accountability controls (view: controls),Formal requirements (any),69,25 of 36,2025,OECD Digital Government Outlook 2026,https://doi.org/10.1787/0496b2bc-en,"53% (19 of 36) use both formal requirements and soft approaches"
+Figure 1,Accountability controls (view: controls),Neither transparency standard nor open register,69,25 of 36,2025,OECD Digital Government Outlook 2026,https://doi.org/10.1787/0496b2bc-en,Gap indicator
+Figure 1,Accountability controls (view: controls),Law or standard requiring algorithmic transparency,31,11 of 36,2025,OECD Digital Government Outlook 2026,https://doi.org/10.1787/0496b2bc-en,
+Figure 1,Accountability controls (view: controls),Open register of public-sector algorithms,17,6 of 36,2025,OECD Digital Government Outlook 2026,https://doi.org/10.1787/0496b2bc-en,
+Figure 1,Accountability controls (view: controls),Both law/standard and open register,17,6 of 36,2025,OECD Digital Government Outlook 2026,https://doi.org/10.1787/0496b2bc-en,"Canada, Estonia, France, Korea, Netherlands, United Kingdom"
+Figure 2,Internet use by income,High-income countries,93,,2026,ITU Facts and Figures 2026,https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/,Gap: 61 pp
+Figure 2,Internet use by income,Low-income countries,32,,2026,ITU Facts and Figures 2026,https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/,Gap: 61 pp
+Figure 2,Internet use by location,Urban,82,,2026,ITU Facts and Figures 2026,https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/,Gap: 19 pp
+Figure 2,Internet use by location,Rural,63,,2026,ITU Facts and Figures 2026,https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/,Gap: 19 pp
+Figure 2,Internet use by gender,Men,79,,2026,ITU Facts and Figures 2026,https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/,Gap: 5 pp
+Figure 2,Internet use by gender,Women,74,,2026,ITU Facts and Figures 2026,https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/,Gap: 5 pp
+Figure 2,Internet use by age,Aged 15-24,86,,2026,ITU Facts and Figures 2026,https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/,Gap: 12 pp
+Figure 2,Internet use by age,Rest of the population,74,,2026,ITU Facts and Figures 2026,https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/,Gap: 12 pp
+Figure 2,Internet use by region,Africa,42,,2026,ITU Facts and Figures 2026,https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/,34 pp below world average
+Figure 2,Internet use by region,Least developed countries,41,,2026,ITU Facts and Figures 2026,https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/,35 pp below world average
+Figure 2,Internet use (reference),World,76,,2026,ITU Facts and Figures 2026,https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/,"6.3 billion online; 2 billion offline"
+Figure 2,5G coverage,High-income countries,86,,2026,ITU Facts and Figures 2026,https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/,Gap: 82 pp
+Figure 2,5G coverage,World,59,,2026,ITU Facts and Figures 2026,https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/,
+Figure 2,5G coverage,Low-income countries,4,,2026,ITU Facts and Figures 2026,https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/,Gap: 82 pp
+Context,Affordability,Data-only mobile broadband basket (median) - world,1.2,,2026,ITU Facts and Figures 2026,https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/,% of GNI per capita
+Context,Affordability,Data-only mobile broadband basket (median) - LDCs,6.1,,2026,ITU Facts and Figures 2026,https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/,% of GNI per capita
+Context,Data availability,Internet use,48,,2026,ITU Facts and Figures 2026,https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/,% of economies reporting data
+Context,Data availability,Digital skills,37,,2026,ITU Facts and Figures 2026,https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/,% of economies reporting data
+Context,Data availability,Mobile phone ownership,28,,2026,ITU Facts and Figures 2026,https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/,% of economies reporting data
+Context,Digital skills,Countries submitting digital-skills data since 2023,,73 countries,2026,ITU Facts and Figures 2026,https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/,"22 countries report overall skill levels; range 1-79%, median 60%"
+Context,E-government,Global EGDI average,0.6675,,2026,UN E-Government Survey 2026,https://ekap.desa.un.org/Reports/un-e-government-survey-2026,"Up 4.6% from 0.6382 in 2024; 194 countries"
+Context,E-government,Countries in high or very high EGDI groups,,151 of 194,2026,UN E-Government Survey 2026,https://ekap.desa.un.org/Reports/un-e-government-survey-2026,"138 of 194 in 2024"
+Context,E-government,Services fully digitalized,27.4,,2026,UN E-Government Survey 2026,https://ekap.desa.un.org/Reports/un-e-government-survey-2026,"Of 72 services assessed; 77.5% at least partially digitalized"
+Context,E-government,Population below global EGDI average,24.3,1.95 billion people,2026,UN E-Government Survey 2026,https://ekap.desa.un.org/Reports/un-e-government-survey-2026,"53.3 million more than in 2024"
+Context,E-government,Countries with ethical AI rules for public administration,,83 of 139,2026,UN E-Government Survey 2026,https://ekap.desa.un.org/Reports/un-e-government-survey-2026,"44 of 2024"
+Context,E-government,Countries with laws on emerging technologies,,108 of 159,2026,UN E-Government Survey 2026,https://ekap.desa.un.org/Reports/un-e-government-survey-2026,"90 in 2024"
+Context,E-government,Countries referencing AI in digital government strategies,,112 of 162,2026,UN E-Government Survey 2026,https://ekap.desa.un.org/Reports/un-e-government-survey-2026,"94 in 2024"
+Context,Identity,People without official identification,,800 million,2024-2025,World Bank ID4D Global Dataset 2025,https://id4d.worldbank.org/global-dataset,"Down from 850 million in 2021"
+Context,Identity,People without a usable digital ID,,2.8 billion,2025,World Bank ID4D Global Dataset 2025,https://id4d.worldbank.org/global-dataset,At least 2.8 billion
+Context,GovTech,GovTech Maturity Index global average,0.589,,2025,World Bank GovTech Maturity Index 2025,https://thedocs.worldbank.org/en/doc/6c6039890ded13838f604eff31f3aa88-0350092025/original/2025-GTMI-Brief.pdf,"0.552 in 2022; 197 economies"
+Context,GovTech,Economies with AI ethical guidelines,45,,2025,World Bank GovTech Maturity Index 2025,https://thedocs.worldbank.org/en/doc/6c6039890ded13838f604eff31f3aa88-0350092025/original/2025-GTMI-Brief.pdf,"About 45% have; about 15% developing (report summary wording)"
+Context,E-waste,E-waste generated (Mt),,62 million tonnes,2022,Global E-waste Monitor 2024,https://ewastemonitor.info/the-global-e-waste-monitor-2024/,"7.8 kg per capita; projected 82 Mt by 2030"
+Context,E-waste,Documented formal collection and recycling rate,22.3,13.8 million tonnes,2022,Global E-waste Monitor 2024,https://ewastemonitor.info/the-global-e-waste-monitor-2024/,"20% projected for 2030"
+Context,E-waste,Formal collection rate,24,,2022,UNCTAD Digital Economy Report 2024,https://unctad.org/publication/digital-economy-report-2024,"47% developed; 7.5% developing"
+Context,OECD,Countries with mandatory central AI use-case repositories,,3 countries,2025,OECD Digital Government Outlook 2026,https://doi.org/10.1787/0496b2bc-en,"Australia, Canada, Estonia"
+Context,OECD,Countries analysing how services are used,44,,2025,OECD Digital Government Outlook 2026,https://doi.org/10.1787/0496b2bc-en,
+Context,OECD,Countries conducting ex post cost-benefit analysis,25,,2025,OECD Digital Government Outlook 2026,https://doi.org/10.1787/0496b2bc-en,
+Context,OECD,Countries with a dedicated public-sector digital skills strategy,17,,2025,OECD Digital Government Outlook 2026,https://doi.org/10.1787/0496b2bc-en,
+Context,OECD,OECD countries using generative AI for at least one purpose,64,,2025,OECD Digital Government Outlook 2026,https://doi.org/10.1787/0496b2bc-en,
+Context,UNESCO,Countries that completed RAM reports,,55 countries,2026,UNESCO AI Readiness Assessment Methodology Meta-Analysis,https://www.unesco.org/ethics-ai/en/ram-meta-analysis-report,"As of March 2026; 195 questions"

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://junseongparkk.github.io/sitemap.xml
