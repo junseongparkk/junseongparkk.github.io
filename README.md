@@ -12,6 +12,7 @@ A plain static site (HTML + CSS + a small amount of vanilla JavaScript). No buil
 |---|---|
 | `index.html` | Home — profile, research interests, project cards, about |
 | `papers/wp-01.html` | Working Paper 01 summary — abstract, four gaps, PAIR Framework checklist, citation |
+| `papers/unfccc-gst2.html` | UNFCCC Second Global Stocktake (GST2) submission: title, main findings, portal record, citation |
 | `projects/ai-readiness-brief.html` | Data & Policy Issue Project 01 — two interactive SVG charts, analysis notes, methodology, sources |
 | `projects/digital-skills-inclusion.html` | Data & Policy Issue Project 02 — Youth Digital Skills & AI-Era Labor Readiness: youth Internet use and digital skills chart, AI exposure of youth employment chart, analysis notes, methodology, sources |
 | `projects/digital-trade-governance.html` | Data & Policy Issue Project 03 — Digital Trade, Services Regulation & AI Governance Readiness: OECD Digital STRI 2025 chart (129 economies; components and 2014–25 change), ITU AI strategies by region chart, analysis notes, methodology, sources |
