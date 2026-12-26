@@ -41,3 +41,9 @@ Every page was checked locally and on the live site in 2026: all internal links 
 ## Data policy
 
 Figures on the site are quoted from primary sources only (ITU, UN DESA, OECD, World Bank, UNESCO, UNCTAD, and the instruments cited in Working Paper 01). Do not add numbers without a verifiable primary source and its URL.
+
+## License
+
+- Site code (HTML, CSS and JavaScript) is released under the MIT License — see [`LICENSE`](LICENSE).
+- Written content on the site is © 2026 Junseong Park; quote it with attribution.
+- Data quoted from third-party primary sources (ITU, UN DESA, OECD, World Bank, UNESCO, UNCTAD) remain under the terms of their respective sources.
