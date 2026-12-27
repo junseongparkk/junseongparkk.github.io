@@ -1,8 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FAFAFC">
+  <script>(function(){try{if(localStorage.getItem('jp-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
   <title>Digital Trade, Services Regulation &amp; AI Governance Readiness: Cross-Country Benchmarks (Data &amp; Policy Issue Project 03) | Junseong Park</title>
   <meta name="description" content="An interactive data brief on digitally delivered services trade, regulatory restrictions on digitally enabled services and national AI governance readiness, built only from official data published by the WTO, the OECD, UNCTAD and ITU. Data &amp; Policy Issue Project No. 03 by Junseong Park, 2026.">
   <meta name="author" content="Junseong Park">
@@ -22,14 +24,16 @@
   <meta name="twitter:description" content="Data &amp; Policy Issue Project No. 03: interactive charts and analysis notes from primary sources (WTO, OECD, UNCTAD, ITU).">
   <meta name="twitter:image" content="https://junseongparkk.github.io/assets/og-card.png">
   <link rel="stylesheet" href="../assets/styles.css">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231b3d63'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' fill='%23fff' text-anchor='middle'%3EJP%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../assets/theme.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300C7BE'/%3E%3Cstop offset='.5' stop-color='%235E5CE6'/%3E%3Cstop offset='1' stop-color='%23BF5AF2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23FAFAFC'/%3E%3Crect x='6' y='6' width='52' height='52' rx='12' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Helvetica,Arial,sans-serif' font-size='26' font-weight='700' fill='%23FFFFFF' text-anchor='middle'%3EJP%3C/text%3E%3C/svg%3E">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
+  <header class="site-header" id="siteHeader">
     <div class="wrap header-inner">
       <a class="brand" href="../index.html">
+        <span class="mark" aria-hidden="true">JP</span>
         <span class="brand-name">Junseong Park</span>
         <span class="brand-sub">Independent Researcher</span>
       </a>
@@ -44,8 +48,14 @@
           <li><a href="../credentials.html">Credentials &amp; Archive</a></li>
         </ul>
       </nav>
+      <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Dark appearance" title="Switch to dark appearance" data-theme-toggle>
+        <span class="tt-ico tt-sun" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.1" fill="currentColor"/><path d="M12 2.6v2.3M12 19.1v2.3M2.6 12h2.3M19.1 12h2.3M5.35 5.35l1.63 1.63M17.02 17.02l1.63 1.63M18.65 5.35l-1.63 1.63M6.98 17.02l-1.63 1.63" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span>
+        <span class="tt-ico tt-moon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.3 14.6A8.7 8.7 0 0 1 9.4 3.7a.7.7 0 0 0-.9-.9 9.8 9.8 0 1 0 12.7 12.7.7.7 0 0 0-.9-.9z" fill="currentColor"/></svg></span>
+        <span class="tt-thumb" aria-hidden="true"></span>
+      </button>
     </div>
   </header>
+  <div class="top-progress" aria-hidden="true"><span></span></div>
 
   <main id="main">
     <header class="page-head wrap">
@@ -121,13 +131,13 @@
           </div>
           <p class="gap-note" id="chart1-gap"></p>
           <div class="chart-legend" id="chart1-legend">
-            <span class="legend-stack-item"><span class="legend-swatch" style="background:#1b3d63;"></span>Infrastructure &amp; connectivity</span>
-            <span class="legend-stack-item"><span class="legend-swatch" style="background:#35618c;"></span>Electronic transactions</span>
-            <span class="legend-stack-item"><span class="legend-swatch" style="background:#5a86ae;"></span>Payment system</span>
-            <span class="legend-stack-item"><span class="legend-swatch" style="background:#8fb0cc;"></span>Intellectual property rights</span>
-            <span class="legend-stack-item"><span class="legend-swatch" style="background:#b9ad97;"></span>Other barriers</span>
-            <span class="legend-change-item" style="display:none;"><span class="legend-swatch" style="background:#9a4b2a;"></span>More restrictive since 2014 (increase)</span>
-            <span class="legend-change-item" style="display:none;"><span class="legend-swatch" style="background:#1b3d63;"></span>Less restrictive since 2014 (decline)</span>
+            <span class="legend-stack-item"><span class="legend-swatch" style="background:var(--chart-accent);"></span>Infrastructure &amp; connectivity</span>
+            <span class="legend-stack-item"><span class="legend-swatch" style="background:var(--chart-c2);"></span>Electronic transactions</span>
+            <span class="legend-stack-item"><span class="legend-swatch" style="background:var(--chart-c3);"></span>Payment system</span>
+            <span class="legend-stack-item"><span class="legend-swatch" style="background:var(--chart-c4);"></span>Intellectual property rights</span>
+            <span class="legend-stack-item"><span class="legend-swatch" style="background:var(--chart-rest);"></span>Other barriers</span>
+            <span class="legend-change-item" style="display:none;"><span class="legend-swatch" style="background:var(--chart-warn);"></span>More restrictive since 2014 (increase)</span>
+            <span class="legend-change-item" style="display:none;"><span class="legend-swatch" style="background:var(--chart-accent);"></span>Less restrictive since 2014 (decline)</span>
             <span id="chart1-legend-note">Hover, tap or focus a row for component values, 2014 comparison and source notes.</span>
           </div>
           <details class="data-details">
@@ -205,9 +215,9 @@
           </div>
           <p class="gap-note" id="chart2-gap"></p>
           <div class="chart-legend" id="chart2-legend">
-            <span class="legend-bars-item"><span class="legend-swatch" style="background:#b9ad97;"></span>2021</span>
-            <span class="legend-bars-item"><span class="legend-swatch" style="background:#1b3d63;"></span>2025</span>
-            <span class="legend-change-item" style="display:none;"><span class="legend-swatch" style="background:#1b3d63;"></span>Increase in the share of countries with AI strategies or policies, 2021–2025 (percentage points)</span>
+            <span class="legend-bars-item"><span class="legend-swatch" style="background:var(--chart-rest);"></span>2021</span>
+            <span class="legend-bars-item"><span class="legend-swatch" style="background:var(--chart-accent);"></span>2025</span>
+            <span class="legend-change-item" style="display:none;"><span class="legend-swatch" style="background:var(--chart-accent);"></span>Increase in the share of countries with AI strategies or policies, 2021–2025 (percentage points)</span>
             <span id="chart2-legend-note">Hover, tap or focus a row for the 2021 value, the 2025 value and the change in percentage points.</span>
           </div>
           <details class="data-details">
@@ -404,23 +414,29 @@
   (function () {
     'use strict';
     var NS = 'http://www.w3.org/2000/svg';
-    var C = {
-      accent: '#1b3d63',
-      warn: '#9a4b2a',
-      track: '#f1eee8',
-      grid: '#e4e0d6',
-      axis: '#c8c2b3',
-      label: '#333946',
-      muted: '#5c6373',
-      faint: '#687080',
-      ink: '#17191f',
-      rest: '#b9ad97',
-      c1: '#1b3d63',
-      c2: '#35618c',
-      c3: '#5a86ae',
-      c4: '#8fb0cc',
-      c5: '#b9ad97'
-    };
+    function readChartPalette() {
+      var cs = getComputedStyle(document.documentElement);
+      function v(name, fallback) { var x = cs.getPropertyValue(name).trim(); return x || fallback; }
+      return {
+        accent: v('--chart-accent', '#0066CC'),
+        warn: v('--chart-warn', '#B25000'),
+        track: v('--chart-track', '#ECECF1'),
+        grid: v('--chart-grid', 'rgba(0,0,0,.08)'),
+        axis: v('--chart-axis', 'rgba(0,0,0,.2)'),
+        label: v('--chart-label', '#3A3A3C'),
+        muted: v('--chart-muted', '#5C5C63'),
+        faint: v('--chart-faint', '#6E6E73'),
+        ink: v('--chart-ink', '#1D1D1F'),
+        rest: v('--chart-rest', '#C9C2B4'),
+        c1: v('--chart-c1', '#0066CC'),
+        c2: v('--chart-c2', '#2F87E0'),
+        c3: v('--chart-c3', '#62A9EE'),
+        c4: v('--chart-c4', '#9BC9F6'),
+        c5: v('--chart-c5', '#C9C2B4'),
+        sep: v('--chart-sep', '#FFFFFF')
+      };
+    }
+    var C = readChartPalette();
 
     function svgEl(name, attrs, text) {
       var el = document.createElementNS(NS, name);
@@ -1154,7 +1170,7 @@
               var w = barMax * v / maxVal;
               g.appendChild(svgEl('rect', {
                 'class': 'bar-rect', x: x, y: barY, width: Math.max(1, w), height: barH,
-                fill: k.color, stroke: '#ffffff', 'stroke-width': 0.6
+                fill: k.color, stroke: C.sep, 'stroke-width': 0.6
               }));
             }
             cum += v;
@@ -1379,7 +1395,15 @@
     // Initial render
     renderChart1('highest');
     renderChart2('bars');
+    document.addEventListener('jp-theme-change', function () {
+      C = readChartPalette();
+      var b1 = document.querySelector('[data-v1][aria-pressed="true"]');
+      var b2 = document.querySelector('[data-v2][aria-pressed="true"]');
+      renderChart1(b1 ? b1.getAttribute('data-v1') : 'highest');
+      renderChart2(b2 ? b2.getAttribute('data-v2') : 'bars');
+    });
   })();
   </script>
+  <script src="../assets/theme.js" defer></script>
 </body>
 </html>

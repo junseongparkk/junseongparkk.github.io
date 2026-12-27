@@ -1,8 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FAFAFC">
+  <script>(function(){try{if(localStorage.getItem('jp-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
   <title>The sink is not a plan: the Republic of Korea's 2035 NDC and the 38 million tonnes it expects the land to absorb (UNFCCC GST2 submission) | Junseong Park</title>
   <meta name="description" content="Submission by Junseong Park to the information collection and preparation component of the second Global Stocktake (UNFCCC GST2), listed on the UNFCCC submission portal in 2026. An 11-page analysis of the land sink in the Republic of Korea's 2035 NDC against 1990–2024 national inventory data.">
   <meta name="author" content="Junseong Park">
@@ -25,6 +27,7 @@
   <meta name="twitter:description" content="Input to the second Global Stocktake (ICP) · 2026 · Junseong Park. An 11-page analysis of the Republic of Korea's 2035 NDC and the 38.3 Mt land sink it expects the land to absorb.">
   <meta name="twitter:image" content="https://junseongparkk.github.io/assets/og-card.png">
   <link rel="stylesheet" href="../assets/styles.css">
+  <link rel="stylesheet" href="../assets/theme.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -46,14 +49,15 @@
     }
   }
   </script>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231b3d63'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' fill='%23fff' text-anchor='middle'%3EJP%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300C7BE'/%3E%3Cstop offset='.5' stop-color='%235E5CE6'/%3E%3Cstop offset='1' stop-color='%23BF5AF2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23FAFAFC'/%3E%3Crect x='6' y='6' width='52' height='52' rx='12' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Helvetica,Arial,sans-serif' font-size='26' font-weight='700' fill='%23FFFFFF' text-anchor='middle'%3EJP%3C/text%3E%3C/svg%3E">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
+  <header class="site-header" id="siteHeader">
     <div class="wrap header-inner">
       <a class="brand" href="../index.html">
+        <span class="mark" aria-hidden="true">JP</span>
         <span class="brand-name">Junseong Park</span>
         <span class="brand-sub">Independent Researcher</span>
       </a>
@@ -68,8 +72,14 @@
           <li><a href="../credentials.html">Credentials &amp; Archive</a></li>
         </ul>
       </nav>
+      <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Dark appearance" title="Switch to dark appearance" data-theme-toggle>
+        <span class="tt-ico tt-sun" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.1" fill="currentColor"/><path d="M12 2.6v2.3M12 19.1v2.3M2.6 12h2.3M19.1 12h2.3M5.35 5.35l1.63 1.63M17.02 17.02l1.63 1.63M18.65 5.35l-1.63 1.63M6.98 17.02l-1.63 1.63" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span>
+        <span class="tt-ico tt-moon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.3 14.6A8.7 8.7 0 0 1 9.4 3.7a.7.7 0 0 0-.9-.9 9.8 9.8 0 1 0 12.7 12.7.7.7 0 0 0-.9-.9z" fill="currentColor"/></svg></span>
+        <span class="tt-thumb" aria-hidden="true"></span>
+      </button>
     </div>
   </header>
+  <div class="top-progress" aria-hidden="true"><span></span></div>
 
   <main id="main">
     <header class="page-head wrap">
@@ -269,5 +279,6 @@
       </div>
     </div>
   </footer>
+  <script src="../assets/theme.js" defer></script>
 </body>
 </html>
