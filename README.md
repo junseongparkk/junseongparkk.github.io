@@ -21,7 +21,8 @@ A plain static site (HTML + CSS + a small amount of vanilla JavaScript). No buil
 ## Assets
 
 - `assets/styles.css` — the single stylesheet (light mode, serif headings, mobile responsive)
-- `assets/Working-Paper-01_AI-Accountability-and-Digital-Inclusion_Junseong-Park.pdf` — Working Paper 01 (A4, 6 pages)
+- `assets/Working-Paper-01_v2.pdf` — Working Paper 01, Second edition (A4, 31 pages; Zenodo DOI 10.5281/zenodo.25685331)
+- `assets/Working-Paper-01_AI-Accountability-and-Digital-Inclusion_Junseong-Park.pdf` — legacy path, same Second-edition PDF (kept so existing links do not break)
 - `assets/wp-01-page-1.png` — preview of page 1 of the PDF
 - `assets/ai-readiness-brief-data.csv` — data behind Figures 1 and 2 and the context indicators of Project 01
 - `assets/digital-skills-inclusion-data.csv` — data behind Figures 1 and 2 and the context indicators of Project 02
