@@ -26,10 +26,10 @@ html[data-theme="light"]{
   --accent:#0066CC; --accent-hover:#004F9E; --accent-2:#0071E3;
   --accent-soft:rgba(0,102,204,.07); --accent-line:rgba(0,102,204,.18);
   --warn:#B25000; --warn-soft:rgba(255,159,10,.10); --warn-ink:#6A3212;
-  --row-hover:rgba(0,0,0,.028); --code-bg:#F4F4F8; --table-bg:#FFFFFF; --tooltip-bg:#17191F;
+  --row-hover:rgba(0,0,0,.028); --code-bg:rgba(244,244,249,.80); --table-bg:rgba(255,255,255,.76); --tooltip-bg:#17191F;
   --img-shadow:0 24px 48px -28px rgba(40,40,100,.5);
   --prism:linear-gradient(90deg,#00C7BE 0%,#0A84FF 26%,#5E5CE6 50%,#BF5AF2 72%,#FF9F0A 100%);
-  --glass:linear-gradient(180deg, rgba(255,255,255,.96), rgba(255,255,255,.84));
+  --glass:linear-gradient(180deg, rgba(255,255,255,.92), rgba(255,255,255,.78));
   --card-border:rgba(0,0,0,.06);
   --card-shadow:inset 0 1px 0 rgba(255,255,255,.98), 0 1px 2px rgba(20,20,50,.04), 0 28px 56px -32px rgba(40,40,100,.24);
   --card-shadow-hover:inset 0 1px 0 #fff, 0 2px 4px rgba(20,20,50,.04), 0 46px 80px -36px rgba(40,40,100,.34);
@@ -59,9 +59,9 @@ html[data-theme="dark"]{
   --accent-soft:rgba(100,210,255,.08); --accent-line:rgba(100,210,255,.18);
   --blue:#2997FF; --cyan:#64D2FF; --indigo:#5E5CE6; --violet:#BF5AF2; --green:#30D158;
   --warn:#FF9F0A; --warn-soft:rgba(255,159,10,.10); --warn-ink:#FFD08A;
-  --row-hover:rgba(255,255,255,.035); --code-bg:rgba(255,255,255,.045); --table-bg:rgba(255,255,255,.025); --tooltip-bg:#1C1C22;
+  --row-hover:rgba(255,255,255,.035); --code-bg:rgba(18,18,24,.62); --table-bg:rgba(16,16,22,.60); --tooltip-bg:#1C1C22;
   --img-shadow:0 28px 60px -30px rgba(0,0,0,.9);
-  --glass:rgba(255,255,255,.04);
+  --glass:rgba(255,255,255,.05);
   --card-border:rgba(255,255,255,.09);
   --card-shadow:inset 0 1px 0 rgba(255,255,255,.08), 0 30px 70px -36px rgba(0,0,0,.9);
   --card-shadow-hover:inset 0 1px 0 rgba(255,255,255,.11), 0 44px 90px -36px rgba(0,0,0,.95);
@@ -103,6 +103,83 @@ html[data-theme="light"] :focus-visible{outline:2px solid var(--accent-2); outli
 html[data-theme="dark"] :focus-visible{outline:2px solid var(--accent-2); outline-offset:3px; border-radius:8px;}
 a{color:var(--accent); text-decoration-thickness:1px; text-underline-offset:.18em;}
 a:hover{color:var(--accent-hover);}
+
+/* ==========================================================================
+   Fixed ambient ribbon-wave backdrop (every page)
+   One viewport-fixed aurora layer behind the page: sky-blue → violet → peach
+   colour fields plus thin optical prism ribbons, rebuilt from the hero's
+   original ribbon style without any image or external request. Scroll drift
+   is a bounded translate3d() on the two data-ambient-depth layers (GPU only);
+   idle drift is a transform-only keyframe animation. Once the hero scrolls
+   away the layer dims (0.52 light / 0.50 dark) so body copy, tables and code stay crisp.
+   ========================================================================== */
+.ambient{position:fixed; inset:0; z-index:0; pointer-events:none; overflow:hidden;
+  opacity:1; transition:opacity .75s ease;}
+.ambient.is-quiet{opacity:.52;}
+html[data-theme="dark"] .ambient.is-quiet{opacity:.50;}
+main, .site-footer, .footer{position:relative; z-index:1;}
+
+.ambient-mesh{position:absolute; inset:0; will-change:transform;}
+.ambient-blob{position:absolute; border-radius:50%; pointer-events:none; will-change:transform;}
+html[data-theme="light"] .amb-1{left:-16%; top:6%; width:58vmax; height:42vmax;
+  background:radial-gradient(50% 50% at 50% 50%, rgba(104,166,255,.40) 0%, rgba(118,178,255,.21) 34%, rgba(118,178,255,0) 72%);}
+html[data-theme="light"] .amb-2{left:20%; top:-15%; width:56vmax; height:46vmax;
+  background:radial-gradient(50% 50% at 50% 50%, rgba(146,128,255,.30) 0%, rgba(156,140,255,.16) 34%, rgba(156,140,255,0) 72%);}
+html[data-theme="light"] .amb-3{left:66%; top:2%; width:46vmax; height:38vmax;
+  background:radial-gradient(50% 50% at 50% 50%, rgba(255,168,124,.38) 0%, rgba(255,178,140,.20) 34%, rgba(255,178,140,0) 72%);}
+html[data-theme="light"] .amb-4{left:-14%; top:-17%; width:38vmax; height:32vmax;
+  background:radial-gradient(50% 50% at 50% 50%, rgba(112,222,214,.24) 0%, rgba(122,226,220,.12) 34%, rgba(122,226,220,0) 70%);}
+html[data-theme="light"] .amb-5{left:51%; top:-7%; width:46vmax; height:34vmax;
+  background:radial-gradient(50% 50% at 50% 50%, rgba(242,150,215,.24) 0%, rgba(242,158,220,.13) 34%, rgba(242,158,220,0) 70%);}
+html[data-theme="light"] .amb-6{left:10%; top:39%; width:50vmax; height:40vmax;
+  background:radial-gradient(50% 50% at 50% 50%, rgba(132,120,255,.15) 0%, rgba(140,128,255,.08) 34%, rgba(140,128,255,0) 72%);}
+
+html[data-theme="dark"] .amb-1{left:-16%; top:6%; width:58vmax; height:42vmax;
+  background:radial-gradient(50% 50% at 50% 50%, rgba(10,132,255,.22) 0%, rgba(10,132,255,.10) 34%, rgba(10,132,255,0) 72%);}
+html[data-theme="dark"] .amb-2{left:20%; top:-15%; width:56vmax; height:46vmax;
+  background:radial-gradient(50% 50% at 50% 50%, rgba(110,92,246,.24) 0%, rgba(110,92,246,.12) 34%, rgba(110,92,246,0) 72%);}
+html[data-theme="dark"] .amb-3{left:66%; top:2%; width:46vmax; height:38vmax;
+  background:radial-gradient(50% 50% at 50% 50%, rgba(255,120,80,.15) 0%, rgba(255,120,80,.07) 34%, rgba(255,120,80,0) 72%);}
+html[data-theme="dark"] .amb-4{left:-14%; top:-17%; width:38vmax; height:32vmax;
+  background:radial-gradient(50% 50% at 50% 50%, rgba(0,199,190,.13) 0%, rgba(0,199,190,.06) 34%, rgba(0,199,190,0) 70%);}
+html[data-theme="dark"] .amb-5{left:51%; top:-7%; width:46vmax; height:34vmax;
+  background:radial-gradient(50% 50% at 50% 50%, rgba(191,90,242,.16) 0%, rgba(191,90,242,.08) 34%, rgba(191,90,242,0) 70%);}
+html[data-theme="dark"] .amb-6{left:10%; top:39%; width:50vmax; height:40vmax;
+  background:radial-gradient(50% 50% at 50% 50%, rgba(94,92,230,.14) 0%, rgba(94,92,230,.07) 34%, rgba(94,92,230,0) 72%);}
+
+@keyframes amb-float-a{0%{transform:translate3d(0,0,0) scale(1);} 50%{transform:translate3d(2.4vw,-1.8vh,0) scale(1.06);} 100%{transform:translate3d(0,0,0) scale(1);}}
+@keyframes amb-float-b{0%{transform:translate3d(0,0,0) scale(1.05);} 50%{transform:translate3d(-2.2vw,1.6vh,0) scale(1);} 100%{transform:translate3d(0,0,0) scale(1.05);}}
+.amb-1{animation:amb-float-a 36s ease-in-out infinite;}
+.amb-2{animation:amb-float-b 42s ease-in-out infinite;}
+.amb-3{animation:amb-float-a 38s ease-in-out -8s infinite;}
+.amb-4{animation:amb-float-b 46s ease-in-out -14s infinite;}
+.amb-5{animation:amb-float-a 40s ease-in-out -20s infinite;}
+.amb-6{animation:amb-float-b 34s ease-in-out -6s infinite;}
+
+.ambient-sway{position:absolute; inset:0; will-change:transform; animation:am-sway 26s ease-in-out infinite alternate;}
+.ambient-lines{position:absolute; left:-120px; top:-160px; width:calc(100% + 240px); height:calc(100% + 320px); max-width:none; display:block; will-change:transform;}
+@keyframes am-sway{0%{transform:translate3d(-18px,6px,0) rotate(.35deg);} 100%{transform:translate3d(18px,-8px,0) rotate(-.35deg);}}
+
+html[data-theme="light"] .am-glow{opacity:.30;}
+html[data-theme="light"] .am-l1{opacity:.58;}
+html[data-theme="light"] .am-l2{opacity:.42;}
+html[data-theme="light"] .am-l3{opacity:.32;}
+html[data-theme="dark"] .am-glow{opacity:.20;}
+html[data-theme="dark"] .am-l1{opacity:.50;}
+html[data-theme="dark"] .am-l2{opacity:.40;}
+html[data-theme="dark"] .am-l3{opacity:.32;}
+
+@media (prefers-reduced-motion: reduce){
+  .ambient{transition:none;}
+}
+@media print{
+  .ambient{display:none !important;}
+}
+
+/* ---------- tables, code & callouts: frosted glass over the ambient layer ---------- */
+.table-scroll{-webkit-backdrop-filter:blur(22px) saturate(1.5); backdrop-filter:blur(22px) saturate(1.5);}
+pre.code{-webkit-backdrop-filter:blur(20px) saturate(1.4); backdrop-filter:blur(20px) saturate(1.4);}
+.callout{-webkit-backdrop-filter:blur(18px) saturate(1.4); backdrop-filter:blur(18px) saturate(1.4);}
 
 /* ==========================================================================
    Shared header — the home page's frosted slim top bar in both themes

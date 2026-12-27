@@ -52,6 +52,53 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300C7BE'/%3E%3Cstop offset='.5' stop-color='%235E5CE6'/%3E%3Cstop offset='1' stop-color='%23BF5AF2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23FAFAFC'/%3E%3Crect x='6' y='6' width='52' height='52' rx='12' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Helvetica,Arial,sans-serif' font-size='26' font-weight='700' fill='%23FFFFFF' text-anchor='middle'%3EJP%3C/text%3E%3C/svg%3E">
 </head>
 <body>
+  <div class="ambient" aria-hidden="true" data-ambient>
+    <div class="ambient-mesh" data-ambient-depth="0.42">
+      <span class="ambient-blob amb-1"></span>
+      <span class="ambient-blob amb-2"></span>
+      <span class="ambient-blob amb-3"></span>
+      <span class="ambient-blob amb-4"></span>
+      <span class="ambient-blob amb-5"></span>
+      <span class="ambient-blob amb-6"></span>
+    </div>
+    <div class="ambient-sway">
+    <svg class="ambient-lines" data-ambient-depth="1" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+      <defs>
+        <linearGradient id="amg1" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#00C7BE"/>
+          <stop offset=".26" stop-color="#0A84FF"/>
+          <stop offset=".5" stop-color="#5E5CE6"/>
+          <stop offset=".72" stop-color="#BF5AF2"/>
+          <stop offset="1" stop-color="#FF9F0A"/>
+        </linearGradient>
+        <linearGradient id="amg2" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#0A84FF"/>
+          <stop offset=".45" stop-color="#5E5CE6"/>
+          <stop offset=".78" stop-color="#BF5AF2"/>
+          <stop offset="1" stop-color="#FF9F0A"/>
+        </linearGradient>
+        <linearGradient id="amg3" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#38BDF8"/>
+          <stop offset=".3" stop-color="#5E5CE6"/>
+          <stop offset=".58" stop-color="#BF5AF2"/>
+          <stop offset=".82" stop-color="#FF8FB8"/>
+          <stop offset="1" stop-color="#FFB37A"/>
+        </linearGradient>
+        <filter id="amSoft" x="-5%" y="-70%" width="110%" height="240%"><feGaussianBlur stdDeviation="16"/></filter>
+      </defs>
+      <g class="am-ribbon am-r1">
+        <path class="am-glow" d="M -40 428 C 229 264 447 525 699 379 S 1099 224 1368 363" fill="none" stroke="url(#amg3)" stroke-width="62" filter="url(#amSoft)"/>
+      </g>
+      <g class="am-ribbon am-r2">
+        <path class="am-l1" d="M -40 428 C 229 264 447 525 699 379 S 1099 224 1368 363" fill="none" stroke="url(#amg1)" stroke-width="2"/>
+      </g>
+      <g class="am-ribbon am-r3">
+        <path class="am-l2" d="M -40 480 C 255 332 481 570 734 424 S 1125 275 1368 405" fill="none" stroke="url(#amg2)" stroke-width="1.3"/>
+        <path class="am-l3" d="M -40 375 C 255 228 490 462 734 330 S 1064 182 1368 311" fill="none" stroke="url(#amg2)" stroke-width="1"/>
+      </g>
+    </svg>
+    </div>
+  </div>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header" id="siteHeader">

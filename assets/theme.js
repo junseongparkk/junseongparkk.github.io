@@ -71,6 +71,23 @@
   var headers = Array.prototype.slice.call(document.querySelectorAll('.site-header'));
   var bars = Array.prototype.slice.call(document.querySelectorAll('.top-progress span'));
   var ticking = false;
+
+  /* ---------- ambient backdrop: bounded GPU scroll drift (translate3d only) ---------- */
+  var ambient = document.querySelector('[data-ambient]');
+  var ambientLayers = ambient ? Array.prototype.slice.call(ambient.querySelectorAll('[data-ambient-depth]')) : [];
+  function paintAmbient(p){
+    if (!ambient) return;
+    ambient.classList.toggle('is-quiet', (window.scrollY || 0) > window.innerHeight * 0.55);
+    if (reduced()) return;
+    for (var ai = 0; ai < ambientLayers.length; ai++){
+      var el = ambientLayers[ai];
+      var d = parseFloat(el.getAttribute('data-ambient-depth')) || 0;
+      var ax = Math.sin(p * Math.PI * 2) * 14 * d;
+      var ay = -(p * 150 * d);
+      el.style.transform = 'translate3d(' + ax.toFixed(2) + 'px,' + ay.toFixed(2) + 'px,0)';
+    }
+  }
+
   function onScroll(){
     if (ticking) return;
     ticking = true;
@@ -80,10 +97,12 @@
       var s = 'scaleX(' + p.toFixed(4) + ')';
       for (var i = 0; i < bars.length; i++) bars[i].style.transform = s;
       for (var j = 0; j < headers.length; j++) headers[j].classList.toggle('scrolled', window.scrollY > 8);
+      paintAmbient(p);
       ticking = false;
     });
   }
   window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
   onScroll();
 
   /* ---------- nav: horizontal scroll fade when the labels do not fit ---------- */
