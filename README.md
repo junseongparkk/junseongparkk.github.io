@@ -1,6 +1,6 @@
 # junseongparkk.github.io
 
-Personal research website of **Junseong Park — Independent Researcher** (Seoul, Republic of Korea).
+Personal research website of **Junseong Park · Independent Researcher** (Seoul, Republic of Korea).
 
 Live site: <https://junseongparkk.github.io/>
 
@@ -10,24 +10,24 @@ A plain static site (HTML + CSS + a small amount of vanilla JavaScript). No buil
 
 | Path | Content |
 |---|---|
-| `index.html` | Home — profile, research interests, project cards, about |
-| `papers/wp-01.html` | Working Paper 01 summary — abstract, four gaps, PAIR Framework checklist, citation |
+| `index.html` | Home: profile, research interests, project cards, about |
+| `papers/wp-01.html` | Working Paper 01 summary: abstract, four gaps, PAIR Framework checklist, citation |
 | `papers/unfccc-gst2.html` | UNFCCC Second Global Stocktake (GST2) submission: title, main findings, portal record, citation |
-| `projects/ai-readiness-brief.html` | Data & Policy Issue Project 01 — two interactive SVG charts, analysis notes, methodology, sources |
-| `projects/digital-skills-inclusion.html` | Data & Policy Issue Project 02 — Youth Digital Skills & AI-Era Labor Readiness: youth Internet use and digital skills chart, AI exposure of youth employment chart, analysis notes, methodology, sources |
-| `projects/digital-trade-governance.html` | Data & Policy Issue Project 03 — Digital Trade, Services Regulation & AI Governance Readiness: OECD Digital STRI 2025 chart (129 economies; components and 2014–25 change), ITU AI strategies by region chart, analysis notes, methodology, sources |
-| `credentials.html` | Credentials & Public Archive — 33 core international credentials across 13 organizations (ITU Academy 10, World Bank Group 4, UNSSC 3, WTO 1, OECD Academy 1, ADBI 1, UNODC 1, Linux Foundation 1, OpenAI Academy 1, Anthropic Claude Academy 2, LangChain Academy 4, Google Skills 3, Hugging Face 1); archived foundational module & FAO badges; earlier qualifications; selected public repositories |
+| `projects/ai-readiness-brief.html` | Data & Policy Issue Project 01: two interactive SVG charts, analysis notes, methodology, sources |
+| `projects/digital-skills-inclusion.html` | Data & Policy Issue Project 02: Youth Digital Skills & AI-Era Labor Readiness: youth Internet use and digital skills chart, AI exposure of youth employment chart, analysis notes, methodology, sources |
+| `projects/digital-trade-governance.html` | Data & Policy Issue Project 03: Digital Trade, Services Regulation & AI Governance Readiness: OECD Digital STRI 2025 chart (129 economies; components and 2014–25 change), ITU AI strategies by region chart, analysis notes, methodology, sources |
+| `credentials.html` | Credentials & Public Archive: 33 core international credentials across 13 organizations (ITU Academy 10, World Bank Group 4, UNSSC 3, WTO 1, OECD Academy 1, ADBI 1, UNODC 1, Linux Foundation 1, OpenAI Academy 1, Anthropic Claude Academy 2, LangChain Academy 4, Google Skills 3, Hugging Face 1); archived foundational module & FAO badges; earlier qualifications; selected public repositories |
 
 ## Assets
 
-- `assets/styles.css` — the single stylesheet (light mode, serif headings, mobile responsive)
-- `assets/Working-Paper-01_v2.pdf` — Working Paper 01, Second edition (A4, 31 pages; Zenodo DOI 10.5281/zenodo.25685331)
-- `assets/Working-Paper-01_AI-Accountability-and-Digital-Inclusion_Junseong-Park.pdf` — legacy path, same Second-edition PDF (kept so existing links do not break)
-- `assets/wp-01-page-1.png` — preview of page 1 of the PDF
-- `assets/ai-readiness-brief-data.csv` — data behind Figures 1 and 2 and the context indicators of Project 01
-- `assets/digital-skills-inclusion-data.csv` — data behind Figures 1 and 2 and the context indicators of Project 02
-- `assets/digital-trade-governance-data.csv` — data behind Figures 1 and 2, the 2005–2025 WTO world series and the context indicators of Project 03
-- `assets/og-card.png` — 1200×630 Open Graph / Twitter card image linked from every page (`og:image`, `twitter:image`)
+- `assets/styles.css`: the single stylesheet (light mode, serif headings, mobile responsive)
+- `assets/Working-Paper-01_v2.pdf`: Working Paper 01, Second edition (A4, 31 pages; Zenodo DOI 10.5281/zenodo.25685331)
+- `assets/Working-Paper-01_AI-Accountability-and-Digital-Inclusion_Junseong-Park.pdf`: legacy path, same Second-edition PDF (kept so existing links do not break)
+- `assets/wp-01-page-1.png`: preview of page 1 of the PDF
+- `assets/ai-readiness-brief-data.csv`: data behind Figures 1 and 2 and the context indicators of Project 01
+- `assets/digital-skills-inclusion-data.csv`: data behind Figures 1 and 2 and the context indicators of Project 02
+- `assets/digital-trade-governance-data.csv`: data behind Figures 1 and 2, the 2005–2025 WTO world series and the context indicators of Project 03
+- `assets/og-card.png`: 1200×630 Open Graph / Twitter card image linked from every page (`og:image`, `twitter:image`)
 
 ## Verification
 
@@ -45,6 +45,6 @@ Figures on the site are quoted from primary sources only (ITU, UN DESA, OECD, Wo
 
 ## License
 
-- Site code (HTML, CSS and JavaScript) is released under the MIT License — see [`LICENSE`](LICENSE).
+- Site code (HTML, CSS and JavaScript) is released under the MIT License; see [`LICENSE`](LICENSE).
 - Written content on the site is © 2026 Junseong Park; quote it with attribution.
 - Data quoted from third-party primary sources (ITU, UN DESA, OECD, World Bank, UNESCO, UNCTAD) remain under the terms of their respective sources.
