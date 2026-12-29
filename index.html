@@ -33,7 +33,8 @@
   "knowsAbout": ["AI governance", "Agent evaluation", "AI audit", "Counterfactual fairness", "Digital inclusion"],
   "sameAs": [
     "https://www.linkedin.com/in/junseong-park-970b592b3/",
-    "https://github.com/junseongparkk"
+    "https://github.com/junseongparkk",
+    "https://orcid.org/0009-0008-7572-9919"
   ]
 }
 </script>
@@ -554,6 +555,36 @@ html[data-theme="dark"] .toast{box-shadow:0 18px 40px -18px rgba(0,0,0,.95)}
   .toast{bottom:18px;font-size:13.5px}
 }
 /* A11Y-DARK-END */
+
+/* ---------- standards, leaderboards and the December 29 credentials ---------- */
+.std-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.std-card h3{font-size:clamp(1.35rem,1.7vw,1.62rem)}
+.std-card .card-sub{margin-top:8px}
+.cred-list{list-style:none;margin:10px 0 18px;padding:0}
+.cred-list li{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;padding:11px 0;border-top:1px solid rgba(31,27,24,.09);font-size:14.5px;line-height:1.5;color:var(--ink-2)}
+.cred-list li:first-child{border-top:0;padding-top:2px}
+.cred-list b{color:var(--ink);font-weight:600}
+.cred-list a{font-family:var(--mono);font-size:12.5px;color:var(--ink);overflow-wrap:anywhere}
+.cred-list a:hover{text-decoration:underline;text-underline-offset:3px}
+html[data-theme="dark"] .cred-list li{border-top-color:rgba(255,255,255,.10)}
+.lb-head{display:flex;align-items:center;gap:10px;margin:44px 0 16px;font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+.lb-head .rule{width:22px;height:1px;background:var(--line-2);display:inline-block}
+.lb-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.lb{display:flex;flex-direction:column;gap:6px;padding:22px 22px 20px;border-radius:22px;background:var(--tile);border:1px solid rgba(31,27,24,.05);-webkit-backdrop-filter:blur(18px) saturate(1.45);backdrop-filter:blur(18px) saturate(1.45)}
+.lb-k{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);line-height:1.4}
+.lb-v{font-family:var(--display);font-weight:620;font-size:1.8rem;line-height:1.05;letter-spacing:-.03em;color:var(--ink)}
+.lb-v small{font-family:var(--sans);font-weight:500;font-size:12.5px;letter-spacing:0;color:var(--ink-2)}
+.lb-s{margin:0;font-size:13px;line-height:1.5;color:var(--ink-2)}
+.lb a{font-size:12px;font-family:var(--mono);color:var(--ink);overflow-wrap:anywhere}
+.lb a:hover{text-decoration:underline;text-underline-offset:3px}
+html[data-theme="dark"] .lb{background:rgba(18,18,25,.80);border-color:rgba(255,255,255,.08)}
+@media (max-width:900px){.std-grid{grid-template-columns:1fr}.lb-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.lb-grid{grid-template-columns:1fr}}
+/* nav fit after the seventh primary link: tighten desktop padding, hide the role label below 1280, collapse to the Papers pill at 1080, and fit 320 px */
+.nav-links a{padding:8px 9px;font-size:14px}
+@media (max-width:1280px){.brand-role{display:none}}
+@media (max-width:1080px){.nav-links a:not(.is-papers){display:none}}
+@media (max-width:360px){.nav-in{gap:8px}.brand-name{display:none}.nav-links a.is-papers{padding:10px 12px;font-size:13.5px}}
 </style>
 </head>
 <body>
@@ -619,6 +650,7 @@ html[data-theme="dark"] .toast{box-shadow:0 18px 40px -18px rgba(0,0,0,.95)}
       <a href="#example">Example</a>
       <a href="#principles">Principles</a>
       <a href="#credentials">Credentials</a>
+      <a href="#standards">Standards</a>
       <a href="#about">About</a>
     </nav>
     <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch to dark appearance" data-theme-toggle>
@@ -647,10 +679,10 @@ html[data-theme="dark"] .toast{box-shadow:0 18px 40px -18px rgba(0,0,0,.95)}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
         </a>
       </div>
-      <nav class="hero-papers" aria-label="Working papers — one-tap links">
+      <nav class="hero-papers" aria-label="Working papers: one-tap links">
         <a href="papers/wp-01.html">WP 01 · Second edition</a>
         <a href="papers/unfccc-gst2.html">UNFCCC GST2</a>
-        <a href="#papers-briefs">Brief 01–03</a>
+        <a href="#papers-briefs">Brief 01-03</a>
       </nav>
       <p class="aff">Junseong Park · Independent researcher · B.B.A., Korea University</p>
     </div>
@@ -660,7 +692,7 @@ html[data-theme="dark"] .toast{box-shadow:0 18px 40px -18px rgba(0,0,0,.95)}
         <div class="stat"><dt>open-source builds with a public test suite</dt><dd>6</dd></div>
         <div class="stat"><dt>automated tests reported across those six repositories</dt><dd>1,580</dd></div>
         <div class="stat"><dt>line coverage in TraceGuard (2,124 statements)</dt><dd>99.7%</dd></div>
-        <div class="stat"><dt>core international credentials, 13 organizations</dt><dd>33</dd></div>
+        <div class="stat"><dt>core international credentials, 17 organizations</dt><dd>41</dd></div>
       </dl>
       <div class="strip" aria-label="Built with">
         <span class="strip-label">Built with</span>
@@ -718,9 +750,9 @@ html[data-theme="dark"] .toast{box-shadow:0 18px 40px -18px rgba(0,0,0,.95)}
         <p class="paper-sub">Submission to the information collection and preparation component of the second Global Stocktake</p>
         <p class="paper-summary">Tests the land sink in the Republic of Korea's 2035 climate target against 35 years of national inventory data, and shows how much of the net target is carried by removals and offsets.</p>
         <dl class="paper-facts">
-          <div><dt>Length</dt><dd>11 pages · 1990–2024 dataset</dd></div>
-          <div><dt>Record</dt><dd>UNFCCC GST2 portal · cfsid 1543</dd></div>
-          <div><dt>Year</dt><dd>2026 · input under decision 19/CMA.1</dd></div>
+          <div><dt>Length</dt><dd>11 pages · 1990-2024 dataset</dd></div>
+          <div><dt>Record</dt><dd>UNFCCC GST2 portal · cfsid 1543 · 3 files</dd></div>
+          <div><dt>Year</dt><dd>2026 · input under decision 19/CMA.1 · confirmed December 23, 2026</dd></div>
         </dl>
         <div class="paper-actions">
           <a class="p-btn p-btn-primary" href="papers/unfccc-gst2.html">Read online<span class="visually-hidden">: UNFCCC GST2 submission summary</span></a>
@@ -729,7 +761,7 @@ html[data-theme="dark"] .toast{box-shadow:0 18px 40px -18px rgba(0,0,0,.95)}
         </div>
       </article>
 
-      <p class="papers-group" id="papers-briefs"><span>Data &amp; Policy Briefs · 01–03</span><span>Interactive data briefs with open CSV data</span></p>
+      <p class="papers-group" id="papers-briefs"><span>Data &amp; Policy Briefs · 01-03</span><span>Interactive data briefs with open CSV data</span></p>
 
       <article class="paper paper-brief" id="paper-brief01" aria-labelledby="paper-brief01-title">
         <div class="paper-top">
@@ -1039,9 +1071,9 @@ html[data-theme="dark"] .toast{box-shadow:0 18px 40px -18px rgba(0,0,0,.95)}
     <div class="sec-head">
       <div>
         <p class="kicker"><span class="no">05</span><span class="rule" aria-hidden="true"></span>Credentials</p>
-        <h2 class="sec-title" id="credentials-title">Certificates with a public link.</h2>
+        <h2 class="sec-title" id="credentials-title">Credentials, with public links where available.</h2>
       </div>
-      <p class="sec-intro">The EF SET result sits on the test maker's page. The 33 credentials are listed with verification links on the credentials page, and the published ACUS comment links to its document page.</p>
+      <p class="sec-intro">The EF SET result sits on the test maker's page. The 41 credentials span 17 organizations: eight verified on December 29, 2026 are listed below, the earlier 33 are on the credentials page, and the published ACUS comment links to its document page.</p>
     </div>
 
     <div class="cred-grid">
@@ -1065,24 +1097,28 @@ html[data-theme="dark"] .toast{box-shadow:0 18px 40px -18px rgba(0,0,0,.95)}
           <span class="card-tag"><span class="dot" aria-hidden="true"></span>Coursework · 2026</span>
           <span class="card-idx">B</span>
         </div>
-        <h3 id="c-core">33 core international credentials</h3>
-        <p class="cred-big">33<span>across 13 organizations</span></p>
+        <h3 id="c-core">41 international credentials</h3>
+        <p class="cred-big">41<span>across 17 organizations</span></p>
         <ul class="org-chips" aria-label="Credentials by organization">
-          <li>ITU Academy <b>10</b></li>
+          <li>ITU Academy <b>11</b></li>
           <li>World Bank Group <b>4</b></li>
           <li>LangChain Academy <b>4</b></li>
           <li>UNSSC <b>3</b></li>
           <li>Google Skills <b>3</b></li>
+          <li>WTO e-Learning <b>3</b></li>
+          <li>CITI Program (MIT Affiliates) <b>2</b></li>
           <li>Anthropic Claude Academy <b>2</b></li>
-          <li>WTO <b>1</b></li>
+          <li>Oxford Saïd × UNESCO <b>1</b></li>
+          <li>Microsoft Learn <b>1</b></li>
           <li>OECD Academy <b>1</b></li>
           <li>ADBI <b>1</b></li>
           <li>UNODC <b>1</b></li>
           <li>Linux Foundation <b>1</b></li>
           <li>OpenAI Academy <b>1</b></li>
           <li>Hugging Face <b>1</b></li>
+          <li>UNU × Microsoft × LinkedIn <b>1</b></li>
         </ul>
-        <p class="cred-desc">Self-paced online courses completed in 2026 on AI governance, evaluation, data and digital inclusion. Each credential is listed with a verification link on the credentials page.</p>
+        <p class="cred-desc">Self-paced online courses and badges completed in 2026 on AI governance, evaluation, data and digital inclusion. Each credential with a public verification link points to its issuer page; the eight verified on December 29, 2026 are listed in the next card.</p>
         <div class="card-foot">
           <a class="card-link" href="https://junseongparkk.github.io/credentials.html" target="_blank" rel="noopener">junseongparkk.github.io/credentials.html
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
@@ -1090,10 +1126,29 @@ html[data-theme="dark"] .toast{box-shadow:0 18px 40px -18px rgba(0,0,0,.95)}
         </div>
       </article>
 
+      <article class="cred cred-wide" aria-labelledby="c-new">
+        <div class="card-top">
+          <span class="card-tag"><span class="dot" aria-hidden="true"></span>Verified December 29, 2026</span>
+          <span class="card-idx">C</span>
+        </div>
+        <h3 id="c-new">Eight new credentials and badges</h3>
+        <ul class="cred-list" aria-label="Credentials verified on December 29, 2026">
+          <li><b>Oxford Saïd × UNESCO</b> · AI and Digital Transformation in Government (CPD Certified) <a href="https://certify.sbs.ox.ac.uk/f94c1eea-0fb7-4a38-95ca-124df5e40734" target="_blank" rel="noopener">certificate</a></li>
+          <li><b>UNU × Microsoft × LinkedIn</b> · Responsible AI in a Global Context (Professional Certificate; completed December 29, 2026)</li>
+          <li><b>CITI Program (MIT Affiliates)</b> · Data or Specimens Only Research (100%; Record ID 81603324; expires December 29, 2029) <a href="https://www.citiprogram.org/verify/?k5b4156bd-9a74-4a00-b24b-686deae25e09-81603324" target="_blank" rel="noopener">verify</a></li>
+          <li><b>CITI Program (MIT Affiliates)</b> · Conflicts of Interest (100%; Record ID 81603325; expires December 29, 2030) <a href="https://www.citiprogram.org/verify/?k6918f9db-6b3d-4b18-bd8a-14cfaf2ac498-81603325" target="_blank" rel="noopener">verify</a></li>
+          <li><b>ITU Academy</b> · Data governance basics (Digital badge, 25OS500263MUL-E-D) <a href="https://credentials.academy.itu.int/2e439a29-7ef7-445c-918b-79890221d9c0" target="_blank" rel="noopener">credential</a></li>
+          <li><b>Microsoft Learn</b> · GitHub responsible AI (learning-path trophy) <a href="https://learn.microsoft.com/api/achievements/share/en-us/parkjunseong-1646/WQZX6Q9N" target="_blank" rel="noopener">achievement</a></li>
+          <li><b>WTO e-Learning</b> · What are the objectives of the WTO Trade Facilitation Agreement (TFA)? (Digital badge) <a href="https://www.learning.wto.org/badges/badge.php?hash=cd1c27b59061c134d72a9863534ac54ab21f09fc" target="_blank" rel="noopener">badge</a></li>
+          <li><b>WTO e-Learning</b> · Customs Valuation: What is it all about? (Digital badge) <a href="https://www.learning.wto.org/badges/badge.php?hash=669f27c10e979182ce0102fda30b1ea5808a2301" target="_blank" rel="noopener">badge</a></li>
+        </ul>
+        <p class="cred-desc">The Oxford Saïd × UNESCO item is issued as a CPD Certified certificate; UNU × Microsoft × LinkedIn issued a Professional Certificate; the CITI Program items are completion records for MIT Affiliates; the ITU Academy and WTO e-Learning items are digital badges, and the Microsoft Learn item is a learning-path trophy. Where a link is shown, it opens the issuer's own page.</p>
+      </article>
+
       <article class="cred cred-wide" aria-labelledby="c-acus">
         <div class="card-top">
           <span class="card-tag"><span class="dot" aria-hidden="true"></span>Published public comment · ACUS</span>
-          <span class="card-idx">C</span>
+          <span class="card-idx">D</span>
         </div>
         <h3 id="c-acus">Comment on Policies on the Use of Generative Super Intelligence in Agency Adjudication</h3>
         <p class="cred-big">ACUS<span>published December 28, 2026</span></p>
@@ -1110,10 +1165,146 @@ html[data-theme="dark"] .toast{box-shadow:0 18px 40px -18px rgba(0,0,0,.95)}
     </div>
   </section>
 
+  <section class="section wrap" id="standards" aria-labelledby="standards-title">
+    <div class="sec-head">
+      <div>
+        <p class="kicker"><span class="no">06</span><span class="rule" aria-hidden="true"></span>Standards &amp; leaderboards</p>
+        <h2 class="sec-title" id="standards-title">Public threads, standards work and leaderboard records.</h2>
+      </div>
+      <p class="sec-intro">On December 29, 2026: joined two W3C Community Groups under the Individual CLA, the AI Agent Protocol Community Group and the Persistent Human-AI Teams on the Web Community Group, opened five public threads across W3C, the UK AI Security Institute, OpenSSF and OWASP, and posted a proposal to the HAI Teams public list archive. Each link goes to the public thread, and each status says where it stands. Leaderboard standings were checked on the platforms' own boards the same day.</p>
+    </div>
+
+    <div class="std-grid">
+      <article class="card std-card" aria-labelledby="s-w3c">
+        <div class="card-top">
+          <span class="card-tag"><span class="dot" aria-hidden="true"></span>Standards group · W3C</span>
+          <span class="card-idx">S1</span>
+        </div>
+        <h3 id="s-w3c"><a href="https://www.w3.org/groups/cg/agentprotocol/" target="_blank" rel="noopener">AI Agent Protocol Community Group</a></h3>
+        <p class="card-sub">Participant, Individual CLA · joined December 29, 2026</p>
+        <p class="card-desc">Opened issue #55: Define per-operation approval binding and verifier checks for high-risk actions. It proposes binding fields and seven negative tests for one-time approval of high-risk operations, from the open requirement in the Agent Authorization document.</p>
+        <ul class="chips" aria-label="W3C status">
+          <li>Participant · Individual CLA</li>
+          <li>Issue #55 · open</li>
+        </ul>
+        <div class="card-foot">
+          <a class="card-link" href="https://github.com/w3c-cg/ai-agent-protocol/issues/55" target="_blank" rel="noopener">github.com/w3c-cg/ai-agent-protocol/issues/55
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="card std-card" aria-labelledby="s-aisi">
+        <div class="card-top">
+          <span class="card-tag"><span class="dot" aria-hidden="true"></span>Pull request · UK AI Security Institute</span>
+          <span class="card-idx">S2</span>
+        </div>
+        <h3 id="s-aisi"><a href="https://github.com/UKGovernmentBEIS/control-arena/pull/1065" target="_blank" rel="noopener">control-arena pull request #1065</a></h3>
+        <p class="card-sub">UK AI Security Institute (control-arena) · opened December 29, 2026</p>
+        <p class="card-desc">fix(serde): give callables a stable identity so task names distinguish them. Lambdas and closures with different captured values serialised to the same name, so eval_set reused one configuration's log for another. The change adds a stable identity in control_arena/serde.py with tests.</p>
+        <ul class="chips" aria-label="Pull request status">
+          <li>Open · unmerged</li>
+          <li>3 files · +430 / -3</li>
+        </ul>
+        <div class="card-foot">
+          <a class="card-link" href="https://github.com/UKGovernmentBEIS/control-arena/pull/1065" target="_blank" rel="noopener">github.com/UKGovernmentBEIS/control-arena/pull/1065
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="card std-card" aria-labelledby="s-openssf">
+        <div class="card-top">
+          <span class="card-tag"><span class="dot" aria-hidden="true"></span>Working group · OpenSSF</span>
+          <span class="card-idx">S3</span>
+        </div>
+        <h3 id="s-openssf"><a href="https://github.com/ossf/ai-ml-security/issues/64#issuecomment-8177367869" target="_blank" rel="noopener">OpenSSF AI/ML Security Working Group, issue #64</a></h3>
+        <p class="card-sub">Technical comment · December 29, 2026</p>
+        <p class="card-desc">Comment on the 2027 AI / ML Security WG roadmap issue proposing section 4.5, Approval lifecycle cases for the shared action-gate set: five rows covering first execution, replay, parameter substitution, expiry and withdrawal.</p>
+        <ul class="chips" aria-label="OpenSSF status">
+          <li>Issue #64 · open</li>
+          <li>Comment posted</li>
+        </ul>
+        <div class="card-foot">
+          <a class="card-link" href="https://github.com/ossf/ai-ml-security/issues/64#issuecomment-8177367869" target="_blank" rel="noopener">github.com/ossf/ai-ml-security/issues/64
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="card std-card" aria-labelledby="s-owasp">
+        <div class="card-top">
+          <span class="card-tag"><span class="dot" aria-hidden="true"></span>Project · OWASP GenAI Security Project</span>
+          <span class="card-idx">S4</span>
+        </div>
+        <h3 id="s-owasp"><a href="https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative/issues/175#issuecomment-8176600611" target="_blank" rel="noopener">OWASP GenAI Security Project: GDSI #175 and ACS #529</a></h3>
+        <p class="card-sub">Comments · December 29, 2026</p>
+        <p class="card-desc">GDSI #175: offered to update GDS02-T1-04 so authentication is the requirement and origin checks are an extra control, and to add a DNS rebinding test to the Verification column. ACS #529: asked for a lead assignment on three concept pages (Trust between agents, the Provenance opener, the Trust basis spectrum). No pull request opened yet.</p>
+        <ul class="chips" aria-label="OWASP status">
+          <li>GDSI #175 · comment</li>
+          <li>ACS #529 · comment</li>
+          <li>No PR opened</li>
+        </ul>
+        <div class="card-foot">
+          <a class="card-link" href="https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative/issues/175#issuecomment-8176600611" target="_blank" rel="noopener">GDSI #175 comment
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <a class="card-link" href="https://github.com/GenAI-Security-Project/agent-control-standard/issues/529#issuecomment-8176618479" target="_blank" rel="noopener">ACS #529 comment
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="card std-card" aria-labelledby="s-hai-teams">
+        <div class="card-top">
+          <span class="card-tag"><span class="dot" aria-hidden="true"></span>Standards group · W3C</span>
+          <span class="card-idx">S5</span>
+        </div>
+        <h3 id="s-hai-teams"><a href="https://www.w3.org/community/hai-teams/participants" target="_blank" rel="noopener">Persistent Human-AI Teams on the Web Community Group</a></h3>
+        <p class="card-sub">Participant, Individual CLA commitment · joined December 29, 2026</p>
+        <p class="card-desc">Posted a proposal to the public list archive: a publisher-side reliance record (tcep.reliance-record/0.1) that links a review receipt to the publication decision, with an offline verifier checklist and negative test cases. The ledger design references TraceGuard commit b43af95.</p>
+        <ul class="chips" aria-label="W3C status">
+          <li>Participant · Individual CLA</li>
+          <li>Proposal · public archive</li>
+        </ul>
+        <div class="card-foot">
+          <a class="card-link" href="https://lists.w3.org/Archives/Public/public-hai-teams/2026Dec/0007.html" target="_blank" rel="noopener">lists.w3.org/Archives/Public/public-hai-teams/2026Dec/0007.html
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <p class="lb-head"><span class="rule" aria-hidden="true"></span>Leaderboard records · checked December 29, 2026</p>
+    <div class="lb-grid">
+      <article class="lb">
+        <span class="lb-k">Challenge Data ENS × QRT #167</span>
+        <span class="lb-v">#187 <small>of 2,146 · top 8.7%</small></span>
+        <p class="lb-s">Performance forecasting by QRT: score 0.7554.</p>
+        <a href="https://challengedata.ens.fr/challenges/167" target="_blank" rel="noopener">challengedata.ens.fr/challenges/167</a>
+      </article>
+      <article class="lb">
+        <span class="lb-k">Zindi · Financial Stress</span>
+        <span class="lb-v">#24 <small>of 279</small></span>
+        <p class="lb-s">Score 0.7445.</p>
+      </article>
+      <article class="lb">
+        <span class="lb-k">MIT DrivenData · #613</span>
+        <span class="lb-v">#33 <small>of 946</small></span>
+        <p class="lb-s">Score 0.4206.</p>
+      </article>
+      <article class="lb">
+        <span class="lb-k">ECMWF AI Weather Quest</span>
+        <span class="lb-v">tas +0.0490</span>
+        <p class="lb-s">Registered on the official leaderboard.</p>
+      </article>
+    </div>
+  </section>
+
   <section class="section wrap" id="about" aria-labelledby="about-title">
     <div class="sec-head">
       <div>
-        <p class="kicker"><span class="no">06</span><span class="rule" aria-hidden="true"></span>About</p>
+        <p class="kicker"><span class="no">07</span><span class="rule" aria-hidden="true"></span>About</p>
         <h2 class="sec-title" id="about-title">Independent researcher, public record.</h2>
       </div>
     </div>
@@ -1131,6 +1322,7 @@ html[data-theme="dark"] .toast{box-shadow:0 18px 40px -18px rgba(0,0,0,.95)}
         <div class="about-links">
           <a href="https://github.com/junseongparkk" target="_blank" rel="noopener">GitHub <span>github.com/junseongparkk</span></a>
           <a href="https://www.linkedin.com/in/junseong-park-970b592b3/" target="_blank" rel="noopener">LinkedIn <span>profile</span></a>
+          <a href="https://orcid.org/0009-0008-7572-9919" target="_blank" rel="noopener">ORCID <span>0009-0008-7572-9919</span></a>
           <a href="https://doi.org/10.5281/zenodo.25685331" target="_blank" rel="noopener">Working Paper No. 01 <span>DOI</span></a>
           <a href="https://www.acus.gov/document/comment-junseong-park-policies-use-generative-super-intelligence-agency-adjudication" target="_blank" rel="noopener">ACUS public comment <span>December 28, 2026</span></a>
           <a href="https://cert.efset.org/STu3hE" target="_blank" rel="noopener">EF SET English Certificate <span>C2 Proficient</span></a>
@@ -1267,7 +1459,7 @@ html[data-theme="dark"] .toast{box-shadow:0 18px 40px -18px rgba(0,0,0,.95)}
       if (!text) return;
       copyText(text).then(function(ok){
         if (ok) {
-          showToast('Citation copied — APA + BibTeX');
+          showToast('Citation copied: APA + BibTeX');
           if (!btn.classList.contains('is-copied')) {
             btn.dataset.label = btn.textContent;
             btn.classList.add('is-copied');
@@ -1279,7 +1471,7 @@ html[data-theme="dark"] .toast{box-shadow:0 18px 40px -18px rgba(0,0,0,.95)}
             btn.classList.remove('is-copied');
           }, 1800);
         } else {
-          showToast('Copy blocked — select the citation on the paper page');
+          showToast('Copy blocked: select the citation on the paper page');
         }
       });
     });
