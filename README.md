@@ -16,7 +16,7 @@ A plain static site (HTML + CSS + a small amount of vanilla JavaScript). No buil
 | `projects/ai-readiness-brief.html` | Data & Policy Issue Project 01: two interactive SVG charts, analysis notes, methodology, sources |
 | `projects/digital-skills-inclusion.html` | Data & Policy Issue Project 02: Youth Digital Skills & AI-Era Labor Readiness: youth Internet use and digital skills chart, AI exposure of youth employment chart, analysis notes, methodology, sources |
 | `projects/digital-trade-governance.html` | Data & Policy Issue Project 03: Digital Trade, Services Regulation & AI Governance Readiness: OECD Digital STRI 2025 chart (129 economies; components and 2014–25 change), ITU AI strategies by region chart, analysis notes, methodology, sources |
-| `credentials.html` | Credentials & Public Archive: 33 core international credentials across 13 organizations (ITU Academy 10, World Bank Group 4, UNSSC 3, WTO 1, OECD Academy 1, ADBI 1, UNODC 1, Linux Foundation 1, OpenAI Academy 1, Anthropic Claude Academy 2, LangChain Academy 4, Google Skills 3, Hugging Face 1); archived foundational module & FAO badges; earlier qualifications; selected public repositories |
+| `credentials.html` | Credentials & Public Archive: 42 core international credentials across 17 organizations (ITU Academy 11, World Bank Group 4, WTO 3, OECD Academy 1, UNSSC 3, ADBI 1, UNODC 1, Oxford Saïd × UNESCO 2, UNU × Microsoft × LinkedIn 1, CITI Program 2, Microsoft Learn 1, Linux Foundation 1, OpenAI Academy 1, Anthropic Claude Academy 2, LangChain Academy 4, Google Skills 3, Hugging Face 1); archived foundational module & FAO badges; earlier qualifications; selected public repositories |
 
 ## Assets
 
