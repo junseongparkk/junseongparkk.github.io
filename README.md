@@ -31,7 +31,7 @@ A plain static site (HTML + CSS + a small amount of vanilla JavaScript). No buil
 
 ## Verification
 
-Every page was checked locally and on the live site in 2026: all internal links and assets resolve, every page returns HTTP 200, and the charts render without console errors at desktop and mobile widths. The HTML tables, the embedded chart data and the CSV files were also cross-checked against each other.
+Every page was checked locally and on the live site: all internal links and assets resolve, every page returns HTTP 200, and the charts render without console errors at desktop and mobile widths. The HTML tables, the embedded chart data and the CSV files were also cross-checked against each other.
 
 ## Editing
 
@@ -46,5 +46,5 @@ Figures on the site are quoted from primary sources only (ITU, UN DESA, OECD, Wo
 ## License
 
 - Site code (HTML, CSS and JavaScript) is released under the MIT License; see [`LICENSE`](LICENSE).
-- Written content on the site is © 2026 Junseong Park; quote it with attribution.
+- Written content on the site is © 2026–2027 Junseong Park; quote it with attribution.
 - Data quoted from third-party primary sources (ITU, UN DESA, OECD, World Bank, UNESCO, UNCTAD) remain under the terms of their respective sources.
